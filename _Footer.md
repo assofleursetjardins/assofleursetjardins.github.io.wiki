@@ -1,0 +1,1 @@
+Conception et réalisation : [Raphael Sanchez](https://raphaelsanchez.github.io), [Steve Beau](http://www.ziopod.fr)
